@@ -60,7 +60,8 @@ interface ScheduleEntry {
 // 2026-10-19 vigil for Saint Gerasimos and 2026-10-26 Saint Demetrius from Părintele Adrian's announcements;
 // 2026-11-01 from the parish Facebook page, 2026-10-29; 2026-11-08 from the parish Facebook page, 2026-11-04;
 // 2026-11-21 from the parish Facebook page, 2026-11-19; 2026-11-29 from the parish Facebook page, 2026-11-26;
-// 2026-11-30 Saint Andrew from the parish Facebook page, 2026-11-29.
+// 2026-11-30 Saint Andrew from the parish Facebook page, 2026-11-29;
+// 2026-12-01 vigil for Saints Cleopa, Paisie and Porphyrios from the parish Facebook page, 2026-11-30.
 // Sunday numbering cross-checked with doxologia.ro/calendar-ortodox/202610 and /202611.
 export const schedule: {
   timeZone: string;
@@ -70,7 +71,7 @@ export const schedule: {
   entries: ScheduleEntry[];
 } = {
   timeZone: 'Europe/Zurich',
-  month: 11,
+  month: 12,
   year: 2026,
   serviceDurationMinutes: 150,
   entries: [
@@ -194,6 +195,15 @@ export const schedule: {
       services: [
         { kind: 'akathist', time: '06:00' },
         { kind: 'liturgy', time: '06:30' },
+      ],
+    },
+    {
+      date: '2026-12-01',
+      occasion: { type: 'feast', feast: 'cleopaPaisiePorphyrios', vigil: true },
+      services: [
+        { kind: 'vespersLitia', time: '18:00' },
+        { kind: 'matins', time: '19:30' },
+        { kind: 'liturgy', time: '20:30' },
       ],
     },
   ],

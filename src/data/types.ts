@@ -1,10 +1,10 @@
 export const languages = ['de', 'ro', 'en', 'fr'] as const;
 export type Language = (typeof languages)[number];
 
-export type ServiceKind = 'vespersLitia' | 'matins' | 'liturgy' | 'confession' | 'venerationParaskevaVestment' | 'akathist' | 'memorialAgape';
-export type FeastKey = 'protection' | 'paraskeva' | 'pantanassa' | 'gerasimos' | 'demetrius' | 'presentationTheotokos' | 'andrew' | 'cleopaPaisiePorphyrios';
+export type ServiceKind = 'vespersLitia' | 'matins' | 'liturgy' | 'confession' | 'venerationParaskevaVestment' | 'akathist' | 'memorialAgape' | 'nicholasChildrenAgape';
+export type FeastKey = 'protection' | 'paraskeva' | 'pantanassa' | 'gerasimos' | 'demetrius' | 'presentationTheotokos' | 'andrew' | 'cleopaPaisiePorphyrios' | 'nicholas';
 
-export type NoteKey = 'servingInBasel';
+export type NoteKey = 'servingInBasel' | 'confessionAfterService';
 
 export interface Copy {
   languageName: string;

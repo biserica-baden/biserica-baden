@@ -61,7 +61,8 @@ interface ScheduleEntry {
 // 2026-11-01 from the parish Facebook page, 2026-10-29; 2026-11-08 from the parish Facebook page, 2026-11-04;
 // 2026-11-21 from the parish Facebook page, 2026-11-19; 2026-11-29 from the parish Facebook page, 2026-11-26;
 // 2026-11-30 Saint Andrew from the parish Facebook page, 2026-11-29;
-// 2026-12-01 vigil for Saints Cleopa, Paisie and Porphyrios from the parish Facebook page, 2026-11-30.
+// 2026-12-01 vigil for Saints Cleopa, Paisie and Porphyrios from the parish Facebook page, 2026-11-30;
+// 2026-12-06 Saint Nicholas from Părintele Adrian's announcement, 2026-12-03.
 // Sunday numbering cross-checked with doxologia.ro/calendar-ortodox/202610 and /202611.
 export const schedule: {
   timeZone: string;
@@ -205,6 +206,16 @@ export const schedule: {
         { kind: 'matins', time: '19:30' },
         { kind: 'liturgy', time: '20:30' },
       ],
+    },
+    {
+      date: '2026-12-06',
+      occasion: { type: 'feast', feast: 'nicholas', vigil: false },
+      services: [
+        { kind: 'matins', time: '08:30' },
+        { kind: 'liturgy', time: '10:30' },
+        { kind: 'nicholasChildrenAgape', time: '12:30' },
+      ],
+      note: 'confessionAfterService',
     },
   ],
 };

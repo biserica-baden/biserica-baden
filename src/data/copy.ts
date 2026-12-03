@@ -64,6 +64,7 @@ export const copy: Record<Language, Copy> = {
       confession: 'Spovedanie',
       venerationParaskevaVestment: 'Închinare la veșmântul Sfintei Parascheva',
       memorialAgape: 'Pomenirea celor adormiți, agapă',
+      nicholasChildrenAgape: 'Copiii îi mulțumesc Sfântului Nicolae · atelier cu copiii · agapă (dezlegare la pește)',
     },
     feasts: {
       protection: 'Acoperământul Maicii Domnului',
@@ -72,6 +73,7 @@ export const copy: Record<Language, Copy> = {
       gerasimos: 'Sfântul Gherasim din Kefalonia',
       demetrius: 'Sfântul Mare Mucenic Dimitrie, Izvorâtorul de Mir',
       presentationTheotokos: 'Intrarea în Biserică a Maicii Domnului',
+      nicholas: 'Sfântul Ierarh Nicolae, Arhiepiscopul Mirelor Lichiei',
       andrew: 'Sfântul Apostol Andrei cel Întâi chemat, Ocrotitorul României',
       cleopaPaisiePorphyrios: 'Sfinții Cleopa, Paisie și Porfirie',
     },
@@ -80,6 +82,7 @@ export const copy: Record<Language, Copy> = {
     noServiceOccasion: 'Nu avem slujbă la Baden · nu putem primi biserica',
     notes: {
       servingInBasel: 'Părintele Adrian slujește la Parohia Basel: Stockackerstrasse 36, Reinach.',
+      confessionAfterService: 'După slujbă, Părintele Adrian stă la dispoziția celor care doresc să se spovedească. Sfântul Nicolae aduce daruri pentru cei mici.',
     },
     sundayAfterPentecost: (number) =>
       number === 1 ? 'Duminica I după Rusalii' : `Duminica a ${roman(number)}-a după Rusalii`,
@@ -132,6 +135,7 @@ export const copy: Record<Language, Copy> = {
       confession: 'Beichte',
       venerationParaskevaVestment: 'Verehrung des Gewandes der heiligen Paraskeva',
       memorialAgape: 'Gedenken an die Entschlafenen, Agape',
+      nicholasChildrenAgape: 'Die Kinder danken dem heiligen Nikolaus · Werkstatt für Kinder · Agape (Fisch erlaubt)',
     },
     feasts: {
       protection: 'Schutz der Gottesgebärerin',
@@ -140,6 +144,7 @@ export const copy: Record<Language, Copy> = {
       gerasimos: 'Heiliger Gerasimos von Kefalonia',
       demetrius: 'Heiliger Großmärtyrer Demetrios der Myronspender',
       presentationTheotokos: 'Einführung der Gottesgebärerin in den Tempel',
+      nicholas: 'Heiliger Nikolaus, Erzbischof von Myra in Lykien',
       andrew: 'Heiliger Apostel Andreas der Erstberufene',
       cleopaPaisiePorphyrios: 'Heilige Kleopa und Paisie von Sihăstria und heiliger Porphyrios von Kafsokalyvia',
     },
@@ -148,6 +153,7 @@ export const copy: Record<Language, Copy> = {
     noServiceOccasion: 'Kein Gottesdienst in Baden · die Kirche steht uns nicht zur Verfügung',
     notes: {
       servingInBasel: 'Pfarrer Adrian feiert den Gottesdienst in der Pfarrei Basel: Stockackerstrasse 36, Reinach.',
+      confessionAfterService: 'Nach dem Gottesdienst steht Pfarrer Adrian für die Beichte zur Verfügung. Der heilige Nikolaus bringt Geschenke für die Kleinen.',
     },
     sundayAfterPentecost: (number) => `${number}. Sonntag nach Pfingsten`,
     scheduleEmpty:
@@ -199,6 +205,7 @@ export const copy: Record<Language, Copy> = {
       confession: 'Confession',
       venerationParaskevaVestment: 'Veneration of the vestment of Saint Paraskeva',
       memorialAgape: 'Commemoration of the departed, agape meal',
+      nicholasChildrenAgape: 'The children thank Saint Nicholas · children’s workshop · agape meal (fish allowed)',
     },
     feasts: {
       protection: 'Protection of the Mother of God',
@@ -207,6 +214,7 @@ export const copy: Record<Language, Copy> = {
       gerasimos: 'Saint Gerasimos of Kefalonia',
       demetrius: 'Holy Great-Martyr Demetrius the Myrrh-streaming',
       presentationTheotokos: 'Entry of the Most Holy Theotokos into the Temple',
+      nicholas: 'Saint Nicholas, Archbishop of Myra in Lycia',
       andrew: 'Holy Apostle Andrew the First-called',
       cleopaPaisiePorphyrios: 'Saints Cleopa and Paisie of Sihăstria and Saint Porphyrios of Kafsokalyvia',
     },
@@ -215,6 +223,7 @@ export const copy: Record<Language, Copy> = {
     noServiceOccasion: 'No service in Baden · the church is not available to us',
     notes: {
       servingInBasel: 'Father Adrian is serving at the Basel parish: Stockackerstrasse 36, Reinach.',
+      confessionAfterService: 'After the service Father Adrian is available for confession. Saint Nicholas brings gifts for the little ones.',
     },
     sundayAfterPentecost: (number) => `${englishOrdinal(number)} Sunday after Pentecost`,
     scheduleEmpty:
@@ -266,6 +275,7 @@ export const copy: Record<Language, Copy> = {
       confession: 'Confession',
       venerationParaskevaVestment: 'Vénération du vêtement de sainte Parascève',
       memorialAgape: 'Commémoraison des défunts, agape',
+      nicholasChildrenAgape: 'Les enfants remercient saint Nicolas · atelier pour les enfants · agape (poisson permis)',
     },
     feasts: {
       protection: 'Protection de la Mère de Dieu',
@@ -274,6 +284,7 @@ export const copy: Record<Language, Copy> = {
       gerasimos: 'Saint Gérasime de Céphalonie',
       demetrius: 'Saint grand-martyr Démétrius le Myroblyte',
       presentationTheotokos: 'Entrée de la Mère de Dieu au Temple',
+      nicholas: 'Saint Nicolas, archevêque de Myre en Lycie',
       andrew: 'Saint apôtre André le Premier-Appelé',
       cleopaPaisiePorphyrios: 'Saints Cléopa et Païssie de Sihăstria et saint Porphyre de Kafsokalyvia',
     },
@@ -282,6 +293,7 @@ export const copy: Record<Language, Copy> = {
     noServiceOccasion: 'Pas d’office à Baden · l’église n’est pas disponible',
     notes: {
       servingInBasel: 'Le père Adrian célèbre à la paroisse de Bâle : Stockackerstrasse 36, Reinach.',
+      confessionAfterService: 'Après l’office, le père Adrian est disponible pour la confession. Saint Nicolas apporte des cadeaux aux petits.',
     },
     sundayAfterPentecost: (number) =>
       number === 1 ? '1er dimanche après la Pentecôte' : `${number}e dimanche après la Pentecôte`,

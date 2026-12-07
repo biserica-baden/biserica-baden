@@ -41,7 +41,8 @@ type Occasion =
   | { type: 'feast'; feast: FeastKey; vigil: boolean }
   | { type: 'confession' }
   // No service in Baden that day; `services` stays empty and the card shows all day.
-  | { type: 'noService' };
+  | { type: 'noService' }
+  | { type: 'concert' };
 
 interface ScheduleEntry {
   date: string;
@@ -62,7 +63,8 @@ interface ScheduleEntry {
 // 2026-11-21 from the parish Facebook page, 2026-11-19; 2026-11-29 from the parish Facebook page, 2026-11-26;
 // 2026-11-30 Saint Andrew from the parish Facebook page, 2026-11-29;
 // 2026-12-01 vigil for Saints Cleopa, Paisie and Porphyrios from the parish Facebook page, 2026-11-30;
-// 2026-12-06 Saint Nicholas from Părintele Adrian's announcement, 2026-12-03.
+// 2026-12-06 Saint Nicholas from Părintele Adrian's announcement, 2026-12-03;
+// 2026-12-11 concert from Părintele Adrian's announcement, 2026-12-07.
 // Sunday numbering cross-checked with doxologia.ro/calendar-ortodox/202610 and /202611.
 export const schedule: {
   timeZone: string;
@@ -216,6 +218,12 @@ export const schedule: {
         { kind: 'nicholasChildrenAgape', time: '12:30' },
       ],
       note: 'confessionAfterService',
+    },
+    {
+      date: '2026-12-11',
+      occasion: { type: 'concert' },
+      services: [{ kind: 'byzantineConcert', time: '19:00' }],
+      note: 'concertFreeEntry',
     },
   ],
 };

@@ -1,10 +1,10 @@
 export const languages = ['de', 'ro', 'en', 'fr'] as const;
 export type Language = (typeof languages)[number];
 
-export type ServiceKind = 'vespersLitia' | 'matins' | 'liturgy' | 'confession' | 'venerationParaskevaVestment' | 'akathist' | 'memorialAgape' | 'nicholasChildrenAgape';
+export type ServiceKind = 'vespersLitia' | 'matins' | 'liturgy' | 'confession' | 'venerationParaskevaVestment' | 'akathist' | 'memorialAgape' | 'nicholasChildrenAgape' | 'byzantineConcert';
 export type FeastKey = 'protection' | 'paraskeva' | 'pantanassa' | 'gerasimos' | 'demetrius' | 'presentationTheotokos' | 'andrew' | 'cleopaPaisiePorphyrios' | 'nicholas';
 
-export type NoteKey = 'servingInBasel' | 'confessionAfterService';
+export type NoteKey = 'servingInBasel' | 'confessionAfterService' | 'concertFreeEntry';
 
 export interface Copy {
   languageName: string;
@@ -33,6 +33,7 @@ export interface Copy {
   vigil: string;
   confessionOccasion: string;
   noServiceOccasion: string;
+  concertOccasion: string;
   notes: Record<NoteKey, string>;
   sundayAfterPentecost: (number: number) => string;
   scheduleEmpty: string;

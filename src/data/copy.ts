@@ -65,6 +65,7 @@ export const copy: Record<Language, Copy> = {
       venerationParaskevaVestment: 'Închinare la veșmântul Sfintei Parascheva',
       memorialAgape: 'Pomenirea celor adormiți, agapă',
       nicholasChildrenAgape: 'Copiii îi mulțumesc Sfântului Nicolae · atelier cu copiii · agapă (dezlegare la pește)',
+      byzantineConcert: 'Concert · Grupul Psaltic „Nectarie Protopsaltul”',
     },
     feasts: {
       protection: 'Acoperământul Maicii Domnului',
@@ -80,9 +81,11 @@ export const copy: Record<Language, Copy> = {
     vigil: 'Priveghere',
     confessionOccasion: 'Taina Spovedaniei · vă rugăm să-l anunțați pe Părintele Adrian',
     noServiceOccasion: 'Nu avem slujbă la Baden · nu putem primi biserica',
+    concertOccasion: 'Concert extraordinar de colinde și cântări bizantine',
     notes: {
       servingInBasel: 'Părintele Adrian slujește la Parohia Basel: Stockackerstrasse 36, Reinach.',
       confessionAfterService: 'După slujbă, Părintele Adrian stă la dispoziția celor care doresc să se spovedească. Sfântul Nicolae aduce daruri pentru cei mici.',
+      concertFreeEntry: 'Intrarea este liberă (se va organiza o colectă). Invitați-i și pe vecinii sau colegii elvețieni!',
     },
     sundayAfterPentecost: (number) =>
       number === 1 ? 'Duminica I după Rusalii' : `Duminica a ${roman(number)}-a după Rusalii`,
@@ -136,6 +139,7 @@ export const copy: Record<Language, Copy> = {
       venerationParaskevaVestment: 'Verehrung des Gewandes der heiligen Paraskeva',
       memorialAgape: 'Gedenken an die Entschlafenen, Agape',
       nicholasChildrenAgape: 'Die Kinder danken dem heiligen Nikolaus · Werkstatt für Kinder · Agape (Fisch erlaubt)',
+      byzantineConcert: 'Konzert · Psaltenchor „Nectarie Protopsaltul“',
     },
     feasts: {
       protection: 'Schutz der Gottesgebärerin',
@@ -151,9 +155,11 @@ export const copy: Record<Language, Copy> = {
     vigil: 'Vigil',
     confessionOccasion: 'Sakrament der Beichte · bitte bei Pfarrer Adrian anmelden',
     noServiceOccasion: 'Kein Gottesdienst in Baden · die Kirche steht uns nicht zur Verfügung',
+    concertOccasion: 'Außerordentliches Konzert mit Weihnachtsliedern und byzantinischen Gesängen',
     notes: {
       servingInBasel: 'Pfarrer Adrian feiert den Gottesdienst in der Pfarrei Basel: Stockackerstrasse 36, Reinach.',
       confessionAfterService: 'Nach dem Gottesdienst steht Pfarrer Adrian für die Beichte zur Verfügung. Der heilige Nikolaus bringt Geschenke für die Kleinen.',
+      concertFreeEntry: 'Eintritt frei (es wird eine Kollekte gesammelt). Laden Sie auch Ihre Nachbarn und Kollegen ein!',
     },
     sundayAfterPentecost: (number) => `${number}. Sonntag nach Pfingsten`,
     scheduleEmpty:
@@ -206,6 +212,7 @@ export const copy: Record<Language, Copy> = {
       venerationParaskevaVestment: 'Veneration of the vestment of Saint Paraskeva',
       memorialAgape: 'Commemoration of the departed, agape meal',
       nicholasChildrenAgape: 'The children thank Saint Nicholas · children’s workshop · agape meal (fish allowed)',
+      byzantineConcert: 'Concert · “Nectarie Protopsaltul” Byzantine choir',
     },
     feasts: {
       protection: 'Protection of the Mother of God',
@@ -221,9 +228,11 @@ export const copy: Record<Language, Copy> = {
     vigil: 'Vigil',
     confessionOccasion: 'Holy Confession · please let Father Adrian know in advance',
     noServiceOccasion: 'No service in Baden · the church is not available to us',
+    concertOccasion: 'Special concert of Christmas carols and Byzantine chant',
     notes: {
       servingInBasel: 'Father Adrian is serving at the Basel parish: Stockackerstrasse 36, Reinach.',
       confessionAfterService: 'After the service Father Adrian is available for confession. Saint Nicholas brings gifts for the little ones.',
+      concertFreeEntry: 'Free entry (a collection will be taken). Bring your neighbours and colleagues too!',
     },
     sundayAfterPentecost: (number) => `${englishOrdinal(number)} Sunday after Pentecost`,
     scheduleEmpty:
@@ -276,6 +285,7 @@ export const copy: Record<Language, Copy> = {
       venerationParaskevaVestment: 'Vénération du vêtement de sainte Parascève',
       memorialAgape: 'Commémoraison des défunts, agape',
       nicholasChildrenAgape: 'Les enfants remercient saint Nicolas · atelier pour les enfants · agape (poisson permis)',
+      byzantineConcert: 'Concert · chœur psaltique « Nectarie Protopsaltul »',
     },
     feasts: {
       protection: 'Protection de la Mère de Dieu',
@@ -291,9 +301,11 @@ export const copy: Record<Language, Copy> = {
     vigil: 'Vigile',
     confessionOccasion: 'Sacrement de la confession · merci de prévenir le père Adrian',
     noServiceOccasion: 'Pas d’office à Baden · l’église n’est pas disponible',
+    concertOccasion: 'Concert exceptionnel de chants de Noël et de chant byzantin',
     notes: {
       servingInBasel: 'Le père Adrian célèbre à la paroisse de Bâle : Stockackerstrasse 36, Reinach.',
       confessionAfterService: 'Après l’office, le père Adrian est disponible pour la confession. Saint Nicolas apporte des cadeaux aux petits.',
+      concertFreeEntry: 'Entrée libre (une collecte sera organisée). Invitez aussi vos voisins et collègues !',
     },
     sundayAfterPentecost: (number) =>
       number === 1 ? '1er dimanche après la Pentecôte' : `${number}e dimanche après la Pentecôte`,

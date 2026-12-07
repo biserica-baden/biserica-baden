@@ -26,6 +26,7 @@ export interface Copy {
   navContact: string;
   scheduleTitle: string;
   nextService: string;
+  nextEvent: string;
   today: string;
   differentTime: string;
   services: Record<ServiceKind, string>;

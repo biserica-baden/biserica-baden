@@ -54,6 +54,7 @@ export const copy: Record<Language, Copy> = {
     navContact: 'Contact',
     scheduleTitle: 'Programul Slujbelor',
     nextService: 'Următoarea slujbă',
+    nextEvent: 'Următorul eveniment',
     today: 'Astăzi',
     differentTime: 'Oră diferită',
     services: {
@@ -128,6 +129,7 @@ export const copy: Record<Language, Copy> = {
     navContact: 'Kontakt',
     scheduleTitle: 'Gottesdienstplan',
     nextService: 'Nächster Gottesdienst',
+    nextEvent: 'Nächste Veranstaltung',
     today: 'Heute',
     differentTime: 'Andere Uhrzeit',
     services: {
@@ -201,6 +203,7 @@ export const copy: Record<Language, Copy> = {
     navContact: 'Contact',
     scheduleTitle: 'Service Schedule',
     nextService: 'Next service',
+    nextEvent: 'Next event',
     today: 'Today',
     differentTime: 'Different time',
     services: {
@@ -274,6 +277,7 @@ export const copy: Record<Language, Copy> = {
     navContact: 'Contact',
     scheduleTitle: 'Horaires des offices',
     nextService: 'Prochain office',
+    nextEvent: 'Prochain événement',
     today: 'Aujourd’hui',
     differentTime: 'Horaire différent',
     services: {

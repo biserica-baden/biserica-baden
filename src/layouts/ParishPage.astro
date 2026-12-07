@@ -253,7 +253,9 @@ const year = new Date().getFullYear();
               <span class="timeline-dot" aria-hidden="true"></span>
               <article class="service-card">
                 <p class="badges">
-                  <span class="badge badge-next">{t.nextService}</span>
+                  <span class="badge badge-next">
+                    {entry.occasion.type === 'concert' ? t.nextEvent : t.nextService}
+                  </span>
                   <span class="badge badge-today">{t.today}</span>
                   {entry.changedTime && <span class="badge badge-changed">{t.differentTime}</span>}
                 </p>

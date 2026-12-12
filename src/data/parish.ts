@@ -64,8 +64,9 @@ interface ScheduleEntry {
 // 2026-11-30 Saint Andrew from the parish Facebook page, 2026-11-29;
 // 2026-12-01 vigil for Saints Cleopa, Paisie and Porphyrios from the parish Facebook page, 2026-11-30;
 // 2026-12-06 Saint Nicholas from Părintele Adrian's announcement, 2026-12-03;
-// 2026-12-11 concert from Părintele Adrian's announcement, 2026-12-07.
-// Sunday numbering cross-checked with doxologia.ro/calendar-ortodox/202610 and /202611.
+// 2026-12-11 concert from Părintele Adrian's announcement, 2026-12-07;
+// 2026-12-13 from Părintele Adrian's announcement, 2026-12-12.
+// Sunday numbering cross-checked with doxologia.ro/calendar-ortodox/202610, /202611 and /202612.
 export const schedule: {
   timeZone: string;
   month: number;
@@ -224,6 +225,15 @@ export const schedule: {
       occasion: { type: 'concert' },
       services: [{ kind: 'byzantineConcert', time: '19:00' }],
       note: 'concertFreeEntry',
+    },
+    {
+      date: '2026-12-13',
+      occasion: { type: 'sundayAfterPentecost', number: 28 },
+      changedTime: true,
+      services: [
+        { kind: 'liturgy', time: '12:00' },
+        { kind: 'agapeConferenceCalciu', time: '14:00' },
+      ],
     },
   ],
 };

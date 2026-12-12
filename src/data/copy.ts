@@ -67,6 +67,7 @@ export const copy: Record<Language, Copy> = {
       memorialAgape: 'Pomenirea celor adormiți, agapă',
       nicholasChildrenAgape: 'Copiii îi mulțumesc Sfântului Nicolae · atelier cu copiii · agapă (dezlegare la pește)',
       byzantineConcert: 'Concert · Grupul Psaltic „Nectarie Protopsaltul”',
+      agapeConferenceCalciu: 'Agapă și conferința „Părintele Calciu și Sfinții închisorilor”',
     },
     feasts: {
       protection: 'Acoperământul Maicii Domnului',
@@ -142,6 +143,7 @@ export const copy: Record<Language, Copy> = {
       memorialAgape: 'Gedenken an die Entschlafenen, Agape',
       nicholasChildrenAgape: 'Die Kinder danken dem heiligen Nikolaus · Werkstatt für Kinder · Agape (Fisch erlaubt)',
       byzantineConcert: 'Konzert · Psaltenchor „Nectarie Protopsaltul“',
+      agapeConferenceCalciu: 'Agape und Vortrag „Vater Calciu und die Heiligen der Gefängnisse“',
     },
     feasts: {
       protection: 'Schutz der Gottesgebärerin',
@@ -216,6 +218,7 @@ export const copy: Record<Language, Copy> = {
       memorialAgape: 'Commemoration of the departed, agape meal',
       nicholasChildrenAgape: 'The children thank Saint Nicholas · children’s workshop · agape meal (fish allowed)',
       byzantineConcert: 'Concert · “Nectarie Protopsaltul” Byzantine choir',
+      agapeConferenceCalciu: 'Agape meal and talk: “Father Calciu and the Saints of the Prisons”',
     },
     feasts: {
       protection: 'Protection of the Mother of God',
@@ -290,6 +293,7 @@ export const copy: Record<Language, Copy> = {
       memorialAgape: 'Commémoraison des défunts, agape',
       nicholasChildrenAgape: 'Les enfants remercient saint Nicolas · atelier pour les enfants · agape (poisson permis)',
       byzantineConcert: 'Concert · chœur psaltique « Nectarie Protopsaltul »',
+      agapeConferenceCalciu: 'Agape et conférence « Le père Calciu et les saints des prisons »',
     },
     feasts: {
       protection: 'Protection de la Mère de Dieu',

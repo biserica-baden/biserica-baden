@@ -68,6 +68,7 @@ export const copy: Record<Language, Copy> = {
       nicholasChildrenAgape: 'Copiii îi mulțumesc Sfântului Nicolae · atelier cu copiii · agapă (dezlegare la pește)',
       byzantineConcert: 'Concert · Grupul Psaltic „Nectarie Protopsaltul”',
       agapeConferenceCalciu: 'Agapă și conferința „Părintele Calciu și Sfinții închisorilor”',
+      nepsisCarolsAgape: 'Recital de colinde cu tinerii din asociația Nepsis Elveția · agapă',
     },
     feasts: {
       protection: 'Acoperământul Maicii Domnului',
@@ -77,6 +78,7 @@ export const copy: Record<Language, Copy> = {
       demetrius: 'Sfântul Mare Mucenic Dimitrie, Izvorâtorul de Mir',
       presentationTheotokos: 'Intrarea în Biserică a Maicii Domnului',
       nicholas: 'Sfântul Ierarh Nicolae, Arhiepiscopul Mirelor Lichiei',
+      sundayBeforeNativity: 'Duminica dinaintea Nașterii Domnului (a Sfinților Părinți după trup ai Domnului)',
       andrew: 'Sfântul Apostol Andrei cel Întâi chemat, Ocrotitorul României',
       cleopaPaisiePorphyrios: 'Sfinții Cleopa, Paisie și Porfirie',
     },
@@ -144,6 +146,7 @@ export const copy: Record<Language, Copy> = {
       nicholasChildrenAgape: 'Die Kinder danken dem heiligen Nikolaus · Werkstatt für Kinder · Agape (Fisch erlaubt)',
       byzantineConcert: 'Konzert · Psaltenchor „Nectarie Protopsaltul“',
       agapeConferenceCalciu: 'Agape und Vortrag „Vater Calciu und die Heiligen der Gefängnisse“',
+      nepsisCarolsAgape: 'Weihnachtslieder mit den Jugendlichen von Nepsis Schweiz · Agape',
     },
     feasts: {
       protection: 'Schutz der Gottesgebärerin',
@@ -153,6 +156,7 @@ export const copy: Record<Language, Copy> = {
       demetrius: 'Heiliger Großmärtyrer Demetrios der Myronspender',
       presentationTheotokos: 'Einführung der Gottesgebärerin in den Tempel',
       nicholas: 'Heiliger Nikolaus, Erzbischof von Myra in Lykien',
+      sundayBeforeNativity: 'Sonntag vor Christi Geburt (der heiligen Väter)',
       andrew: 'Heiliger Apostel Andreas der Erstberufene',
       cleopaPaisiePorphyrios: 'Heilige Kleopa und Paisie von Sihăstria und heiliger Porphyrios von Kafsokalyvia',
     },
@@ -219,6 +223,7 @@ export const copy: Record<Language, Copy> = {
       nicholasChildrenAgape: 'The children thank Saint Nicholas · children’s workshop · agape meal (fish allowed)',
       byzantineConcert: 'Concert · “Nectarie Protopsaltul” Byzantine choir',
       agapeConferenceCalciu: 'Agape meal and talk: “Father Calciu and the Saints of the Prisons”',
+      nepsisCarolsAgape: 'Christmas carols by the young people of Nepsis Switzerland · agape meal',
     },
     feasts: {
       protection: 'Protection of the Mother of God',
@@ -228,6 +233,7 @@ export const copy: Record<Language, Copy> = {
       demetrius: 'Holy Great-Martyr Demetrius the Myrrh-streaming',
       presentationTheotokos: 'Entry of the Most Holy Theotokos into the Temple',
       nicholas: 'Saint Nicholas, Archbishop of Myra in Lycia',
+      sundayBeforeNativity: 'Sunday before the Nativity (of the Holy Fathers)',
       andrew: 'Holy Apostle Andrew the First-called',
       cleopaPaisiePorphyrios: 'Saints Cleopa and Paisie of Sihăstria and Saint Porphyrios of Kafsokalyvia',
     },
@@ -294,6 +300,7 @@ export const copy: Record<Language, Copy> = {
       nicholasChildrenAgape: 'Les enfants remercient saint Nicolas · atelier pour les enfants · agape (poisson permis)',
       byzantineConcert: 'Concert · chœur psaltique « Nectarie Protopsaltul »',
       agapeConferenceCalciu: 'Agape et conférence « Le père Calciu et les saints des prisons »',
+      nepsisCarolsAgape: 'Chants de Noël par les jeunes de Nepsis Suisse · agape',
     },
     feasts: {
       protection: 'Protection de la Mère de Dieu',
@@ -303,6 +310,7 @@ export const copy: Record<Language, Copy> = {
       demetrius: 'Saint grand-martyr Démétrius le Myroblyte',
       presentationTheotokos: 'Entrée de la Mère de Dieu au Temple',
       nicholas: 'Saint Nicolas, archevêque de Myre en Lycie',
+      sundayBeforeNativity: 'Dimanche avant la Nativité (des saints Pères)',
       andrew: 'Saint apôtre André le Premier-Appelé',
       cleopaPaisiePorphyrios: 'Saints Cléopa et Païssie de Sihăstria et saint Porphyre de Kafsokalyvia',
     },

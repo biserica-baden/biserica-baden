@@ -65,7 +65,8 @@ interface ScheduleEntry {
 // 2026-12-01 vigil for Saints Cleopa, Paisie and Porphyrios from the parish Facebook page, 2026-11-30;
 // 2026-12-06 Saint Nicholas from Părintele Adrian's announcement, 2026-12-03;
 // 2026-12-11 concert from Părintele Adrian's announcement, 2026-12-07;
-// 2026-12-13 from Părintele Adrian's announcement, 2026-12-12.
+// 2026-12-13 from Părintele Adrian's announcement, 2026-12-12;
+// 2026-12-20 from the parish Facebook page (Nepsis Elveția program shared by the parish), 2026-12-13.
 // Sunday numbering cross-checked with doxologia.ro/calendar-ortodox/202610, /202611 and /202612.
 export const schedule: {
   timeZone: string;
@@ -233,6 +234,15 @@ export const schedule: {
       services: [
         { kind: 'liturgy', time: '12:00' },
         { kind: 'agapeConferenceCalciu', time: '14:00' },
+      ],
+    },
+    {
+      date: '2026-12-20',
+      occasion: { type: 'feast', feast: 'sundayBeforeNativity', vigil: false },
+      changedTime: true,
+      services: [
+        { kind: 'liturgy', time: '10:00' },
+        { kind: 'nepsisCarolsAgape', time: '12:00' },
       ],
     },
   ],

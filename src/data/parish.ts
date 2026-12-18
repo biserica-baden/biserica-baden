@@ -67,7 +67,8 @@ interface ScheduleEntry {
 // 2026-12-11 concert from Părintele Adrian's announcement, 2026-12-07;
 // 2026-12-13 from Părintele Adrian's announcement, 2026-12-12;
 // 2026-12-20 from the parish Facebook page (Nepsis Elveția program shared by the parish), 2026-12-13,
-// with the times replaced by Părintele Adrian's later announcement, 2026-12-17.
+// with the program replaced by Părintele Adrian's announcement on the parish Facebook page, 2026-12-18
+// (12:00 Parastas; the Nepsis carols are a short concert after the Liturgy, no time given).
 // Sunday numbering cross-checked with doxologia.ro/calendar-ortodox/202610, /202611 and /202612.
 export const schedule: {
   timeZone: string;
@@ -244,7 +245,7 @@ export const schedule: {
       services: [
         { kind: 'matins', time: '08:30' },
         { kind: 'liturgy', time: '10:15' },
-        { kind: 'nepsisCarolsAgape', time: '12:00' },
+        { kind: 'parastas', time: '12:00' },
         { kind: 'parishAssembly', time: '12:30' },
       ],
       note: 'nepsisChoir',

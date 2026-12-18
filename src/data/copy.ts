@@ -71,6 +71,7 @@ export const copy: Record<Language, Copy> = {
       agapeConferenceCalciu: 'Agapă și conferința „Părintele Calciu și Sfinții închisorilor”',
       nepsisCarolsAgape: 'Recital de colinde cu tinerii din asociația Nepsis Elveția · Agapă',
       parishAssembly: 'Adunarea Parohială',
+      parastas: 'Parastas',
     },
     feasts: {
       protection: 'Acoperământul Maicii Domnului',
@@ -92,7 +93,7 @@ export const copy: Record<Language, Copy> = {
       servingInBasel: 'Părintele Adrian slujește la Parohia Basel: Stockackerstrasse 36, Reinach.',
       confessionAfterService: 'După slujbă, Părintele Adrian stă la dispoziția celor care doresc să se spovedească. Sfântul Nicolae aduce daruri pentru cei mici.',
       concertFreeEntry: 'Intrarea este liberă (se va organiza o colectă). Invitați-i și pe vecinii sau colegii elvețieni!',
-      nepsisChoir: 'La strană vor cânta tinerii Nepsis de la Berna.',
+      nepsisChoir: 'La strană vor cânta tinerii Nepsis de la Berna, care vor susține și un scurt concert de colinde după Sfânta Liturghie. După slujbă, Părintele Adrian stă la dispoziția celor care doresc să se spovedească.',
     },
     sundayAfterPentecost: (number) =>
       number === 1 ? 'Duminica I după Rusalii' : `Duminica a ${roman(number)}-a după Rusalii`,
@@ -151,6 +152,7 @@ export const copy: Record<Language, Copy> = {
       agapeConferenceCalciu: 'Agape und Vortrag „Vater Calciu und die Heiligen der Gefängnisse“',
       nepsisCarolsAgape: 'Weihnachtslieder mit den Jugendlichen von Nepsis Schweiz · Agape',
       parishAssembly: 'Pfarreiversammlung',
+      parastas: 'Parastas (Totengedenken)',
     },
     feasts: {
       protection: 'Schutz der Gottesgebärerin',
@@ -172,7 +174,7 @@ export const copy: Record<Language, Copy> = {
       servingInBasel: 'Pfarrer Adrian feiert den Gottesdienst in der Pfarrei Basel: Stockackerstrasse 36, Reinach.',
       confessionAfterService: 'Nach dem Gottesdienst steht Pfarrer Adrian für die Beichte zur Verfügung. Der heilige Nikolaus bringt Geschenke für die Kleinen.',
       concertFreeEntry: 'Eintritt frei (es wird eine Kollekte gesammelt). Laden Sie auch Ihre Nachbarn und Kollegen ein!',
-      nepsisChoir: 'Im Gottesdienst singen die Jugendlichen von Nepsis aus Bern.',
+      nepsisChoir: 'Im Gottesdienst singen die Jugendlichen von Nepsis aus Bern; nach der Göttlichen Liturgie geben sie ein kurzes Weihnachtsliederkonzert. Nach dem Gottesdienst steht Pfarrer Adrian für die Beichte zur Verfügung.',
     },
     sundayAfterPentecost: (number) => `${number}. Sonntag nach Pfingsten`,
     scheduleEmpty:
@@ -230,6 +232,7 @@ export const copy: Record<Language, Copy> = {
       agapeConferenceCalciu: 'Agape meal and talk: “Father Calciu and the Saints of the Prisons”',
       nepsisCarolsAgape: 'Christmas carols by the young people of Nepsis Switzerland · agape meal',
       parishAssembly: 'Parish assembly',
+      parastas: 'Memorial service (Parastas)',
     },
     feasts: {
       protection: 'Protection of the Mother of God',
@@ -251,7 +254,7 @@ export const copy: Record<Language, Copy> = {
       servingInBasel: 'Father Adrian is serving at the Basel parish: Stockackerstrasse 36, Reinach.',
       confessionAfterService: 'After the service Father Adrian is available for confession. Saint Nicholas brings gifts for the little ones.',
       concertFreeEntry: 'Free entry (a collection will be taken). Bring your neighbours and colleagues too!',
-      nepsisChoir: 'The young people of Nepsis from Bern will sing at the service.',
+      nepsisChoir: 'The young people of Nepsis from Bern will sing at the service and give a short carol concert after the Divine Liturgy. After the service Father Adrian is available for confession.',
     },
     sundayAfterPentecost: (number) => `${englishOrdinal(number)} Sunday after Pentecost`,
     scheduleEmpty:
@@ -309,6 +312,7 @@ export const copy: Record<Language, Copy> = {
       agapeConferenceCalciu: 'Agape et conférence « Le père Calciu et les saints des prisons »',
       nepsisCarolsAgape: 'Chants de Noël par les jeunes de Nepsis Suisse · agape',
       parishAssembly: 'Assemblée paroissiale',
+      parastas: 'Office des défunts (Parastas)',
     },
     feasts: {
       protection: 'Protection de la Mère de Dieu',
@@ -330,7 +334,7 @@ export const copy: Record<Language, Copy> = {
       servingInBasel: 'Le père Adrian célèbre à la paroisse de Bâle : Stockackerstrasse 36, Reinach.',
       confessionAfterService: 'Après l’office, le père Adrian est disponible pour la confession. Saint Nicolas apporte des cadeaux aux petits.',
       concertFreeEntry: 'Entrée libre (une collecte sera organisée). Invitez aussi vos voisins et collègues !',
-      nepsisChoir: 'Les jeunes de Nepsis de Berne chanteront pendant l’office.',
+      nepsisChoir: 'Les jeunes de Nepsis de Berne chanteront pendant l’office et donneront un bref concert de chants de Noël après la Divine Liturgie. Après l’office, le père Adrian est disponible pour la confession.',
     },
     sundayAfterPentecost: (number) =>
       number === 1 ? '1er dimanche après la Pentecôte' : `${number}e dimanche après la Pentecôte`,

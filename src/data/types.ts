@@ -1,7 +1,7 @@
 export const languages = ['de', 'ro', 'en', 'fr'] as const;
 export type Language = (typeof languages)[number];
 
-export type ServiceKind = 'vespersLitia' | 'matins' | 'liturgy' | 'confession' | 'venerationParaskevaVestment' | 'akathist' | 'memorialAgape' | 'nicholasChildrenAgape' | 'byzantineConcert' | 'agapeConferenceCalciu' | 'nepsisCarolsAgape' | 'parishAssembly';
+export type ServiceKind = 'vespersLitia' | 'matins' | 'liturgy' | 'confession' | 'venerationParaskevaVestment' | 'akathist' | 'memorialAgape' | 'nicholasChildrenAgape' | 'byzantineConcert' | 'agapeConferenceCalciu' | 'nepsisCarolsAgape' | 'parishAssembly' | 'parastas';
 export type FeastKey = 'protection' | 'paraskeva' | 'pantanassa' | 'gerasimos' | 'demetrius' | 'presentationTheotokos' | 'andrew' | 'cleopaPaisiePorphyrios' | 'nicholas' | 'sundayBeforeNativity';
 
 export type NoteKey = 'servingInBasel' | 'confessionAfterService' | 'concertFreeEntry' | 'nepsisChoir';
